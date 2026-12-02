@@ -1,1 +1,0 @@
-# kimjd0627.github.io
